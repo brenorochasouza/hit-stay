@@ -1,0 +1,25 @@
+{
+ "name": "Hit, Stay",
+ "short_name": "Hit, Stay",
+ "description": "Jogo de cartas e apostas para vários celulares e TV",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17348F",
+ "theme_color": "#0C1F5C",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
